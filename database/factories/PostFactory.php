@@ -21,8 +21,8 @@ class PostFactory extends Factory
         return [
             'title' => fake()->sentence(random_int(5, 15)),
             'slug' => fake()->slug(random_int(6, 12)),
-            'body' => fake()->paragraph(random_int(15, 50)),
-            'author_id' => User::factory()
+            'content' => fake()->paragraph(random_int(15, 50)),
+            'user_id' => User::factory()
         ];
     }
 }

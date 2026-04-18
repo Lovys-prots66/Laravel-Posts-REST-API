@@ -15,7 +15,7 @@ class Post extends Model
         'title',
         'slug',
         'content',
-        'author_id'
+        'user_id'
     ];
 
     public function user() : BelongsTo {
